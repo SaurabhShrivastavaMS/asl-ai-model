@@ -1,0 +1,19 @@
+.DS_Store
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Project artifacts
+data/processed/
+data/quarantine/
+data/raw/
+models/*.pth
